@@ -1,0 +1,8 @@
+{
+  "database_servers": [],
+  "web_servers": [],
+  "authentication_servers": [],
+  "sensitive_data_servers": [],
+  "high_risk_assets": [],
+  "description": "Critical assets will be auto-discovered or manually added"
+}

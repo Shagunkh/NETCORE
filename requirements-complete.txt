@@ -1,0 +1,27 @@
+# Core ML
+pandas==2.2.3
+numpy==2.2.4
+scikit-learn==1.6.1
+joblib==1.4.2
+xgboost==2.1.4
+
+# Network
+scapy==2.6.1
+kafka-python==2.0.3
+
+# API
+fastapi==0.115.12
+uvicorn==0.34.0
+requests==2.32.3
+
+# Database
+redis==5.2.1
+
+# Utilities
+python-dotenv==1.0.1
+python-multipart==0.0.20
+
+# Notifications
+sendgrid==6.11.0
+twilio==9.4.5
+reportlab==4.3.1

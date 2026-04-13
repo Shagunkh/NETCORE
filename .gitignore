@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+venv/
+env/
+.venv/
+
+# Environment Variables
+.env
+
+# Python Caches
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+captures/
